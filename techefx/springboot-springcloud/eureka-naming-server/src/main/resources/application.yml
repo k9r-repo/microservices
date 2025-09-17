@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: eureka-naming-server
+
+server:
+  port: ${port:8761}
+
+eureka:
+  client:
+    register-with-eureka: false # Don't register the server itself as a client
+    fetch-registry: false       # Don't fetch the registry from itself

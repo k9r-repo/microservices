@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: product-enquiry-service
+#  cloud:
+#    discovery:
+#      client:
+#        simple:
+#          instances:
+#            product-stock-service:
+#              - instanceId: product-stock-instance-1
+#                host: localhost
+#                port: 8800
+#              - instanceId: product-stock-instance-2
+#                host: localhost
+#                port: 8801
+
+server:
+  port: 8700
+
+#logging:
+#  level:
+#    org.springframework.cloud.client.discovery.simple: DEBUG # To see SimpleDiscoveryClient activity
+#    org.springframework.cloud.client.discovery: DEBUG
+#    org.springframework.cloud.loadbalancer: DEBUG # To see LoadBalancer decisions
+#    org.springframework.boot.context.properties: TRACE
+#    feign: DEBUG # To see Feign's internal workings
+#    com.k9r.microservices: DEBUG # For your own application logs
+#
+#management:
+#  endpoints:
+#    web:
+#      exposure:
+#        include: "*" # Expose all endpoints for debugging
+#  endpoint:
+#    health:
+#      show-details: always

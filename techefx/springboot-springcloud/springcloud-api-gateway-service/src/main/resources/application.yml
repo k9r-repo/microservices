@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: springcloud-api-gateway-service
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: stock-enquiry
+              uri: http://localhost:8700/
+              predicates:
+                - Path=/product-enquiry/**
+
+server:
+  port: ${port:8900}
